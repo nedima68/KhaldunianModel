@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the related manuscript."
+title: "KhaldunianModel"
+type: software
+authors:
+  - family-names: "Alpdemir"
+    given-names: "M. Nedim"
+    affiliation: "Ankara Science University"
+abstract: "Python implementation of an Ibn Khaldun-inspired system dynamics model for scenario analysis, sensitivity analysis, Monte Carlo experiments, and intervention timing studies."
+keywords:
+  - "computational social systems"
+  - "system dynamics"
+  - "nonlinear modeling"
+  - "Ibn Khaldun"
+  - "simulation-based policy analysis"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alpdemir"
+      given-names: "M. Nedim"
+  title: "Harvesting Classical Insight Via Computational Intelligence: A Computational System Dynamics Model Inspired by Ibn Khaldun's Theory of Social Change"
+  year: 2026
+  journal: "Companion manuscript"
