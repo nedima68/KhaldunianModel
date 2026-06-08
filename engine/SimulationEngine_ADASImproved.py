@@ -6,9 +6,23 @@ The model is an extension of the original Ibn Khaldun model, incorporating addit
 to capture more complex dynamics of social cohesion, economic vitality, luxury, legitimacy, social entropy, 
 knowledge, and technology.
 
-This code is generated with the help of GPTv5.5 Pro and is modified, adapted and tailored to implement the required functionality 
-It is intended to serve for educational and illustrative purposes.
-The model structure, parameters, and control scenarios can be modified to explore different hypotheses about social dynamics
+This code is the implementation of the Scial Dynamic Model inspired by Ibn Khaldun
+as described in the paper titled "Harvesting Classical Insight on Social Change Via Computational Intelligence]{Harvesting Classical Insight Via Computational Intelligence: 
+A Computational System Dynamics Model Inspired by Ibn Khaldun's Theory of Social Change" 
+The code is generated with the help of GPTv5.5 Pro and is modified, adapted and tailored to implement the required functionality 
+
+Since this is a conformal implementation of the model described in the paper, 
+the code is structured to be modular and extensible, 
+allowing for easy modifications and experimentation 
+with different parameter values and control scenarios.  The engine strictly follows the 
+equations and interactions described in the paper, so care should be taken 
+when modifying the equations to ensure consistency 
+with the theoretical framework. The user is advised to use 
+examples in the analysis section of the paper as a reference for 
+how to set up and run simulations using this engine. Experimentations should be done 
+primarily by modifying the parameters (i.e. coefficients) rather than modifying the structure of the equations, 
+to maintain the integrity of the model. 
+
 
 Extended Khaldunian SD/ODE engine with an 8th stock:
     C = Civilized culture / Umran (Hadari Umran)

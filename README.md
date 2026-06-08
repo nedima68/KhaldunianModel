@@ -60,6 +60,16 @@ The simulation engine in [`engine/SimulationEngine_ADASImproved.py`](engine/Simu
 - simulation utilities built on `scipy.integrate.solve_ivp`
 - helper plotting utilities for time series and phase plots
 
+The Engine code is the implementation of the Social Dynamic Model inspired by Ibn Khaldun
+as described in the manuscript mentioned above. Since it is a conformal implementation of the model described in the paper, the engine strictly follows the 
+equations and interactions described in the paper, so care should be taken 
+when modifying the equations to ensure consistency 
+with the theoretical framework. The user is advised to use 
+examples in the analysis folder as a reference for 
+how to set up and run simulations using this engine. Experimentations should be done 
+primarily by modifying the parameters (i.e. coefficients) rather than modifying the structure of the equations to maintain the integrity of the model. 
+
+
 The analysis scripts in [`analysis/`](analysis) use that engine to generate figures and scenario outputs:
 
 - [`analysis/Policy_Analysis_Advanced.py`](analysis/Policy_Analysis_Advanced.py): smooth multi-phase reform inputs and a three-panel policy figure
