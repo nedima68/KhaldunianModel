@@ -142,9 +142,7 @@ The simulations are therefore best read as scenario experiments and structural d
 ## Reproducibility and Publication Notes
 
 - The code is organized so the `analysis/` scripts can run from this repository without depending on the larger local workspace they were originally developed in.
-- The manuscript-facing explanation in this repository is based on the local companion paper draft `Ibn_Haldun_SystemDyn_Springer-v3`.
-- Before a public GitHub release, review [`PUBLISHING_CHECKLIST.md`](PUBLISHING_CHECKLIST.md), especially the license decision and paper-link update.
-
+- The manuscript-facing explanation in this repository is based on the local companion paper draft (to be provided after publication, if accepted).
 ## Citation
 
 If you use this repository in academic work, please cite the software and the related manuscript. A starter citation file is included in [`CITATION.cff`](CITATION.cff).
